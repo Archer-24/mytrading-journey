@@ -1,0 +1,29 @@
+{
+  "short_name": "TradeJournal",
+  "name": "Trading Journal & Portfolio Analytics",
+  "description": "Offline-capable Trading Journal, FIFO P&L Calculator, and Portfolio Sector Breakdown in Thai Baht (฿).",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    },
+    {
+      "src": "/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#fcfbf8",
+  "theme_color": "#1c1917",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "categories": ["finance", "productivity", "utilities"]
+}

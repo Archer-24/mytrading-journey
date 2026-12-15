@@ -1,0 +1,6 @@
+{
+  "name": "Trading Journal",
+  "description": "Transaction-based trading journal, FIFO portfolio tracker, open position pie chart allocation, sector breakdown, and installable Progressive Web App (PWA) in Thai Baht (฿).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
